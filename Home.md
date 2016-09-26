@@ -1,3 +1,6 @@
 Welcome to the donut wiki!
-# Git
-Make sure to add "Signed-off-by: ..." by adding -s at git commit, or enable "prepare-commit-msg" hook.
+# About Git
+Make sure to add "Signed-off-by:
+* Use "git commit -s" 
+* Enable "prepare-commit-msg" in .git/hooks
+```
