@@ -7,8 +7,8 @@ Make sure to add "Signed-off-by: <...>" to your commit messages via
 or
  
 * enabling "prepare-commit-msg" by renaming the file .git/hooks/prepare-commit-msg.sample to .git/hooks/prepare-commit-msg and removing the two "#" at the end of this file.
-<br>
-SOB=$(git var GIT_AUTHOR_IDENT | sed -n 's/^\(.*>\).*$/Signed-off-by: \1/p')
-<br>
-grep -qs "^$SOB" "$1" || echo "$SOB" >> "$1"
+
+>    SOB=$(git var GIT_AUTHOR_IDENT | sed -n 's/^\(.*>\).*$/Signed-off-by: \1/p')
+     <br>
+     grep -qs "^$SOB" "$1" || echo "$SOB" >> "$1"
 
