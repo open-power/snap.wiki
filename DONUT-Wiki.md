@@ -11,4 +11,5 @@ or
 >    SOB=$(git var GIT_AUTHOR_IDENT | sed -n 's/^\(.*>\).*$/Signed-off-by: \1/p')
      <br>
      grep -qs "^$SOB" "$1" || echo "$SOB" >> "$1"
-
+## Flashing new Images (bin) files on your Accelerator using capi-flash-schript.sh
+[Get Capi Flash tools from Github using this link](https://github.com/ibm-capi/capi-utils)
