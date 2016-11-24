@@ -1,7 +1,10 @@
-#Welcome to the donut wiki !
+# Welcome to the donut wiki !
 ![Donut Logo](http://openpowerfoundation.org/wp-content/uploads/2016/03/black-background-2-150x150.jpg)
-## About Git
+
+## Using Git
+
 Make sure to add "Signed-off-by: <...>" to your commit messages via
+
 * using "git commit -s"
 
 or
@@ -12,6 +15,8 @@ or
      <br>
      grep -qs "^$SOB" "$1" || echo "$SOB" >> "$1"
 
-## Flashing new Images (bin) files on your Accelerator using capi-flash-schript.sh
+## Flashing new Bitstreams
 
-[Get Capi Flash tools from Github using this link](https://github.com/ibm-capi/capi-utils)
+To update the bitstream/images (bin) files on your FPGA accelerator card, please use the capi-flash-schript utility. The last version of this tool can be downloaded from the following location:
+
+* [capi-utils](https://github.com/ibm-capi/capi-utils)
