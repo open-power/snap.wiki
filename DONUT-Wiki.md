@@ -15,6 +15,8 @@ or
      <br>
      grep -qs "^$SOB" "$1" || echo "$SOB" >> "$1"
 
+By adding the Signed-off-by message you declare that you have read, understood and accept our contribution rules outlined in the following document: https://github.com/open-power/donut/blob/OpenCL/CONTRIBUTING.md
+
 ## Flashing new Bitstreams
 
 To update the bitstream/images (bin) files on your FPGA accelerator card, please use the capi-flash-schript utility. The last version of this tool can be downloaded from the following location:
