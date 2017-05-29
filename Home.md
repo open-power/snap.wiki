@@ -1,1 +1,1 @@
-Welcome to the donut wiki!
+Welcome to the CAPI SNAP Framework Wiki!
